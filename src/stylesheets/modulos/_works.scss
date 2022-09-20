@@ -1,0 +1,68 @@
+.works{
+    background-color: white;    
+    position: relative;
+    width: 100%;
+    z-index: 10;
+
+    &__bottomtitle{
+        height: 2px;
+        width: 400px;
+        background-color: $blueLight;
+    }
+    &__cards{
+        width: 100%;
+        padding-left: 0;
+        padding-right: 0;
+        margin-bottom: 20px;
+        @include Small{
+            margin-top: 40px;
+            padding-left: 0;
+            padding-right: 0;
+            width: 400px;
+        }
+        
+
+    }
+    &__container{
+        margin-bottom: 60px;
+    }
+    &__img{
+        height: 250px;
+    }
+    &__img:hover{
+        
+        @include Large{
+            height: 280px;        
+            position: absolute;
+            width: 405px;
+        }
+        
+    }
+    &__row{
+        // width: 100%;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 30px;
+        @include Small{
+            justify-content: space-around;
+        }
+        @include Medium{
+            justify-content: space-around;
+        }
+        @include Large{
+            justify-content: space-around;
+        }
+    }
+    &__title{
+        padding-top: 30px;
+        text-align: center;
+    }
+    &__title-top{
+        margin-top: 30px;
+    }
+    &__toptitle{
+        height: 2px;
+        width: 200px;
+        background-color: $blueLight;
+    }
+}

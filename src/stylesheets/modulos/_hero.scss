@@ -1,0 +1,120 @@
+.hero{
+    // position: relative;
+    // background-color: $blue;
+    height: 100vh;
+    // padding-top: 18.25rem;
+    // padding-bottom: 17.25rem;       
+    background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('../image/header-background1.png') center center no-repeat;
+    background-size: auto, auto;
+    background-size: cover;
+    text-align: center; 
+    text-align: left;
+    @include Small{
+        
+    }
+    @include Medium{
+        padding-top: 15rem;
+        padding-bottom: 14rem;   
+        // background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('../image/header-background.jpg') center center no-repeat;
+
+    }
+    @include Large{
+        padding-top: 18.25rem;
+        padding-bottom: 17.25rem; 
+        background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url('../image/header-background.jpg') center center no-repeat;
+        background-size: cover;
+    }
+    &__change{
+        opacity: 0.6;
+    }
+
+    &__h1-large{
+        margin-bottom: 1.75rem;
+        color: $grayLight;
+        font-size: 2.8rem;
+        line-height: 4.625rem;
+        font-family: "Poppins";
+        font-weight: 700;
+        @include Small{
+            font-size: 2.7rem;
+            
+        }
+        @include Medium{
+            font-size: 2.7rem;
+            
+        }
+        @include Large{
+            font-size: 3.75rem;
+            
+        }
+    }
+    &__row{
+        padding-top: 190px;
+        @include Small{
+            // padding-top: 0;
+        }
+        @include Medium{
+            padding-top: 0;
+        }
+    }
+    &__text-container{
+
+        width: 100%;
+        @include Small{
+            width: 350px;
+        }
+        @include Medium{
+            width: 540px;
+        }
+        @include Large{
+            width: 540px;
+        }
+    }
+    &__title{
+        position: absolute;
+        top: 40%;
+        transform: translateX(30%);
+        h1{
+            font-size: 60px;
+            color: white;
+
+        }
+        strong::before{
+            content: '<'
+        }
+        strong::after{
+            content: '>'
+        }
+    }
+    &__strong{
+        color: $blueLogo;
+        
+    }
+    &__subtitle{
+        font-weight: 700;
+        font-size: 2.5rem;
+        line-height: 3.25rem;
+        font-family: "Poppins";
+        color: white;
+        position: absolute;
+        top: 40%;
+         transform: translateX(65%);
+        width: 440px;
+        // background-color: $blue;
+    }
+    &__subtitle_present{
+        color: rgb(70, 188, 242);
+    }
+    &__subtitle_soft{
+        font-size: 50px;
+        line-height: 4.625rem;      
+    }
+    img{
+        height: 100%;
+        // opacity: 0.6;
+        width: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)),center center no-repeat;
+        background-size: auto, auto;
+        background-size: cover;
+    }
+}

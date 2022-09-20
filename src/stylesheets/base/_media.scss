@@ -1,0 +1,30 @@
+@mixin Small {
+    @media screen and(min-width: 376px){
+        @content;
+    }
+}
+@mixin XSmall {
+    @media screen and(min-width: 450px){
+        @content;
+    }
+}
+@mixin Medium {
+    @media screen and (min-width: 776px){
+        @content;
+    }
+}
+@mixin Large {
+    @media screen and (min-width: 992px){
+        @content;
+    }
+}
+@mixin XLarge {
+    @media screen and ( min-width: 1200px){
+        @content; 
+    } 
+}
+// @mixin XLarge {
+//     @media screen and ( min-width: 1900px){
+//         @content; 
+//     } 
+// }

@@ -1,0 +1,220 @@
+.skills{
+    height: 600px;
+    background-color: transparent;
+    width: 100%;
+    &__body{
+        padding: 0;
+    }
+    &__bottomtitle{
+        height: 2px;
+        width: 400px;
+        background-color: $blueLight;
+    }
+    &__col{
+        width: 100%;
+        @include Small{
+            // width: 41.6666%;
+        }
+        @include Medium{
+            padding-left: 0;
+            padding-right: 0;
+        }
+        @include Large{
+            width: 50%;
+            padding-left: 0;
+            padding-right: 0;
+        }
+        @include XLarge{
+            width: 50%;
+        }
+    }
+    &__container{
+        padding-left:3%;
+        padding-right: 3%;
+        @include Small{
+            padding-top: 20px;
+        }
+        @include XSmall{
+            padding-top: 20px;
+        }
+        @include Medium{
+            padding-top: 0;
+        }
+        @include Large{
+            height: 100%;
+            padding-top: 200px;
+            padding-bottom: 200px;
+        }
+    }
+    &__container-info{
+        padding-left:3%;
+        padding-right: 3%;
+        @include Small{
+
+        }
+        @include XSmall{
+
+        }
+        @include Medium{
+            padding-left:0;
+            padding-right: 0;
+        }
+        @include Large{
+            height: 100%;
+            padding-top: 45px;
+            padding-left: 0;
+            // padding-right: 12px;
+        }
+    }
+    &__images{
+        // height: 70px;
+        // margin: 20px 10px;
+        // width: 90px;
+        height: 70px;
+        padding: 0px 10px;
+        width: 90px;
+        margin-bottom: 50px;    
+        margin-right: 10px;
+        @include Small{
+            // height: 80px;
+            // margin: 17px 20px;
+            // width: 95px;    
+        }
+        @include XSmall{
+            // height: 80px;
+            // margin: 17px 20px;
+            // width: 90px;    
+        }
+        @include Medium{
+            height: 90px;
+            margin: 17px 20px;
+            width: 100px;    
+        }
+        @include Large{
+            height: 90px;
+            margin: 17px 20px;
+            width: 100px;    
+        }
+        
+    }
+    &__images :hover &__img{
+        opacity: 0.5;
+    }
+    &__img{
+        height: 100%;
+        width: 100%;
+    }
+    &__info{
+        margin-top: 50px;
+        p{
+            color: white;
+            font-size: 17px;
+            @include Small{
+                font-size: 20px;
+            }
+            @include XSmall{
+                font-size: 20px;
+            }
+            @include Medium{
+                font-size: 25px;
+            }
+            @include Large{
+                font-size: 25px;
+            }
+        }
+    }
+    &__rate{
+        background-color: $blueLight;
+        height: 4px;
+        transform: translateY(-3px);
+        width: 70%;
+    }
+    &__rate4{
+        background-color: $blueLight;
+        height: 4px;
+        transform: translateY(-3px);
+        width: 90%;
+    }
+    &__rate5{
+        background-color: $blueLight;
+        height: 4px;
+        transform: translateY(-3px);
+        width: 100%;
+    }
+    &__rateback{
+        height: 2px;
+        background-color: white;
+        width: 100%;
+        
+    }
+   
+    &__rate-settings{
+        display: flex;
+    }
+    &__row{
+        display: block;        
+        height: 100%;
+        @include Small{
+            display: block;
+            // justify-content: space-between;
+            // padding-top: 120px;
+        }
+        @include Medium{
+            display: flex;
+            justify-content: space-between;
+            padding-top:0;
+        }
+        @include Large{
+            display: flex;
+            justify-content: space-between;
+            padding-top: 0;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+    }
+    &__row-flex{
+        display: flex;
+        justify-content: space-around;
+        @include Small{
+
+        }
+    }
+    &__title{
+        text-align: left;
+        padding-top: 30px;
+        // padding-bottom: 30px;
+        h1{
+            color: white;
+        }
+    }
+    &__text{
+        color: white;
+        text-align: center;
+        margin-bottom: 0;
+        font-size: 15px;
+        @include Small{
+            font-size: 14px;
+        }
+        @include XSmall{
+            font-size: 14px;
+        }
+        @include Medium{
+            font-size: 14px;
+        }
+        @include Large{
+            font-size: 15px;
+        }
+    }
+    &__text-left{
+        text-align: left;
+        color: white;
+    }
+    &__title-top{
+        margin-top: 30px;
+    }
+    &__toptitle{
+        height: 2px;
+        width: 200px;
+        background-color: $blueLight;
+    }
+}
