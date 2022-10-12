@@ -61,6 +61,11 @@ export const skills=[
     },
     {
         "rate":"4",
+        "image": require('../image/sass.png'),
+        "name" : "Sass"
+    },
+    {
+        "rate":"4",
         "image": require('../image/wordpress.png'),
         "name" : "Worepress"
     },

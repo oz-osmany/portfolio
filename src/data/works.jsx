@@ -9,6 +9,16 @@ export const works=[
         "image": require('../image/oztools.jpg'),
         "address":"https://contrato.oz-tools.com"
     },
+    {
+        "title":"Oz-crm. Software developed with React for Senses of Cuba",
+        "image": require('../image/crm.jpg'),
+        "address":"https://salsa.oz-tools.com"
+    },
+    {
+        "title":"Web para examen de MasterD",
+        "image": require('../image/masterd.jpg'),
+        "address":"https://oz-osmany.github.io/masterd-examen/"
+    },
     
     
     {
@@ -32,6 +42,11 @@ export const works=[
         "address":"https://oz-osmany.github.io/huddle-landing/"
     },
     {
+        "title":"Process automation. Developed with Java",
+        "image": require('../image/automatizacion.jpg'),
+        "address":"https://github.com/oz-osmany/soluciones_rapidaas"
+    },
+    {
         "title":"Noticias PL. Mobile App with React Native for Prensa latina",
         "image": require('../image/plnoticia.png'),
         "address":"https://salsa.oz-tools.com"
@@ -46,15 +61,7 @@ export const works=[
         "image": require('../image/films.png'),
         "address":"https://github.com/oz-osmany/films"
     },
-    {
-        "title":"Process automation. Developed with Java",
-        "image": require('../image/automatizacion.jpg'),
-        "address":"https://github.com/oz-osmany/soluciones_rapidaas"
-    },
+  
     
-    {
-        "title":"Oz-crm. Software developed with React for Senses of Cuba",
-        "image": require('../image/crm.jpg'),
-        "address":"https://salsa.oz-tools.com"
-    },
+    
 ]

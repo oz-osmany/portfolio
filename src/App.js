@@ -119,7 +119,7 @@ const App=()=> {
       <section id='skills' className='skills principal__back'>
         <div className='principal__back-dark'>
           {/* <div className='container '> */}
-            <div className='row skills__row container-lg margen'>
+            <div className='row skills__row skills__container-lg margen'>
               <div className='col-5 skills__col'>
                 {/* Explicacion de las habilidades  */}
                 <div className='skills__title'>
