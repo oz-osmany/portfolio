@@ -1,0 +1,90 @@
+.contact{
+    background-color: $dark;
+    // height: 200px;
+    width: 100%;
+    color: white;
+    padding-bottom: 20px;
+    
+    &__fondo{
+        background-color: white;
+        height: 20px;
+        left: 10px;
+        position: relative;
+        top: 10px;
+        width: 20px;
+        @include Large{
+            height: 30px;
+            left: 20px;
+            top: 20px;
+        }
+    }
+    &__form{
+        margin-top: 20px;
+        @include Large{
+            width: 400px;
+        }
+    }
+    &__form_int{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 5px;
+    }
+    &__git{
+        position: relative;
+        bottom: 20px;
+        @include Large{
+            bottom: 30px; 
+        }
+    }
+    &__img{
+        height: 40px;
+        width: 40px;
+        @include Large{
+            height: 60px;
+            width: 60px; 
+        }
+    }
+    &__info{
+        display: block;
+
+        @include Medium{
+            display: flex;
+            justify-content: space-between;
+        }
+        @include Large{
+            display: flex;
+            justify-content: space-between;
+        }
+    }
+    &__interior{
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        
+    }
+    &__list{
+        display: flex;
+        justify-content: center;
+    }
+    &__redes{
+        margin-top: 20px;
+    }
+    &__title-top{
+        padding-top: 30px;
+    }
+}
+ul{
+    list-style: none;
+}
+li{
+    margin-right: 20px;
+}
+input{
+    border-color: $blue;
+    border-radius: 10px;
+    width: 100%;
+}
+textarea{
+    border-radius: 10px;
+    width: 100%;
+}

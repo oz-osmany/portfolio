@@ -4,12 +4,17 @@ import { works } from './data/works';
 import { skills } from './data/skills';
 import hamburg from './image/icon-hamburger.svg';
 import 'animate.css';
+import 'eins-modal/dist/css/eins-modal.min.css'
+import 'eins-modal';
 
 const App=()=> {
   const osmany=require("./image/header-background.jpg");
   const engineer=require("./image/osmany.jpeg");
   const entrepreneur=require("./image/emprendedor.webp");
-  const logoazul=require('./image/logoazul.png')
+  const logoazul=require('./image/logoazul.png');
+  const linkedin=require('./image/linkedin.png')
+  const git=require('./image/gitcontact.png')
+  const cv=require('./image/cv.png')
   // const waypoint = new Waypoint({
   //   element: document.getElementById('about'),
   //   handler: function(direction) {
@@ -125,7 +130,7 @@ const App=()=> {
                 <div className='skills__title'>
                   <div className='skills__title-top'>
                     <div className='skills__toptitle'></div>
-                      <h1 className='container-lg'>My Skills</h1>
+                      <h1 className='container-lg'>My skills</h1>
                     <div className='skills__bottomtitle'></div>
                   </div>
                   <div className='skills__container-info '>
@@ -187,16 +192,18 @@ const App=()=> {
             <h1>My Works</h1>
           </div> */}
           <div className='works__title-top'>
-          <div className='works__toptitle'></div>
-            <h1 className='container-lg'>My Works</h1>
-          <div className='works__bottomtitle'></div>
-        </div>
+            <div className='works__toptitle'></div>
+              <h1 className='container-lg'>My works</h1>
+            <div className='works__bottomtitle'></div>
+          </div>
           <div className="row works__row ">  
+          {/* <div><a data-modal-id="pw-portafolio"><img src="./img/pagina-web-portafolio2022.png" alt="" /></a></div> */}
             {
               works.map(work=>{
                 return(
                     <div className="card works__cards" >
-                      <a href={work.address}>
+                      {/* <a data-modal-id={work.id}> */}
+                      <a href={work.address} >
                         <img src={work.image} className="card-img-top works__img" alt="ejemplo" />
                         {/* <div className="card-body">
                           <p className="card-text">{work.title}</p>
@@ -211,9 +218,53 @@ const App=()=> {
 
         </div>
       </section>
+      {/* Aqui va la inforamacion de contacto */}
+      <div className='contact'>
+        <div class="container-lg">
+          <div className='contact__title-top'>
+            <div className='works__toptitle'></div>
+              <h1 className='container-lg '>My contacts</h1>
+            <div className='works__bottomtitle'></div>
+          </div>
+          <div className='contact__info'>
+            <div className='contact__redes'>
+              <ul className='contact__list'>
+                
+                <li><a href='https://www.linkedin.com/in/osmany-machado-vald%C3%A9s-ab125b206/'>
+                  <img src={linkedin} className='contact__img'/></a></li>
+                <li><a href='https://github.com/oz-osmany'>
+                  <div className='contact__fondo'></div>
+                  <img src={git} className='contact__img contact__git'/>
+                </a>
+                </li>
+                <li><a href='https://drive.google.com/file/d/1hd_pY6HRQjwWF2WeZgYM6FPv39nRjx38/view?usp=sharing'>
+                  <img src={cv} className='contact__img'/>
+                  </a></li>
+                
+              </ul>
+            </div>
+            <div className='contact__form'>
+              {/* El numero al final del http es mi correo codificado */}
+              <form class="form"action="https://formsubmit.co/c312390735e5237b4d69ef8648149f8c" method="POST">
+                <div className='contact__interior'>
+                  <div className='contact__form_int'><input type="text" name="name" required /></div>
+                  <div className='contact__form_int'><input type="email" name="email" placeholder='nombre@hotmail.com' required/></div>
+                  <div className='contact__form_int'><textarea rows="8"  /></div>
+                  <div className='contact__form_int'><button type="submit" value="Enviar"/></div>
+                  <input type="hidden" name="_next" value="http://localhost:3000"/>
+                  <input type="hidden" name="_captcha" value="false"/>
+                </div>
+              </form>
+            </div>
+            
+          </div>
+        </div>
+      </div>
       </main>
+      {
+
+      }
       
-      {/* Contacts */}
     </div>
   );
 }
