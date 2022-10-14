@@ -58,7 +58,7 @@ const App=()=> {
             <div className="row hero__row">
                 <div className="col-lg-6">
                     <div className="hero__text-container">
-                        <h1 className="hero__h1-large" id='hero'>Software Developer UX <strong className='hero__strong'>apps</strong>  Backend <stron className='hero__strong'>&</stron> Frontend</h1>
+                        <h1 className="hero__h1-large" id='hero'>Software Developer UX <strong className='hero__strong'>apps</strong>  Backend <strong className='hero__strong'>&</strong> Frontend</h1>
                         <a className="btn-solid-lg page-scroll" href="#about">Discover</a>
                         <a className="btn-outline-lg page-scroll" href="#contact"><i className="fas fa-user"></i>Contact Me</a>
                     </div> 
@@ -123,8 +123,8 @@ const App=()=> {
       {/* My skills */}
       <section id='skills' className='skills principal__back'>
         <div className='principal__back-dark'>
-          {/* <div className='container '> */}
-            <div className='row skills__row skills__container-lg margen'>
+          <div className='container-lg '>
+            <div className='row skills__row  '>
               <div className='col-5 skills__col'>
                 {/* Explicacion de las habilidades  */}
                 <div className='skills__title'>
@@ -152,7 +152,7 @@ const App=()=> {
                       skills.map(skill=>{
                           return(
         
-                                <div className="skills__images" >
+                                <div className="skills__images" key={skill.id}>
                                   <img src={skill.image} className="card-img-top skills__img" alt="ejemplo" />
                                   <div className="card-body skills__body">
                                     <p className="card-text skills__text">{skill.name}</p>
@@ -182,7 +182,7 @@ const App=()=> {
             </div>
            
            
-          {/* </div> */}
+          </div>
         </div>
       </section>
       {/* My works */}
@@ -201,14 +201,47 @@ const App=()=> {
             {
               works.map(work=>{
                 return(
-                    <div className="card works__cards" >
+                    <div className="card works__cards" key={work.id}>
                       {/* <a data-modal-id={work.id}> */}
-                      <a href={work.address} >
+                      <a data-modal-id={work.id} >
                         <img src={work.image} className="card-img-top works__img" alt="ejemplo" />
                         {/* <div className="card-body">
                           <p className="card-text">{work.title}</p>
                         </div> */}
                       </a>
+
+                        <div id={work.id} className="eins-modal" data-options="openTransition: expandIn; openDuration: 200;">
+                          <div className="eins-modal-content complement">
+                              <div className="pw-content"> 
+                                  <div className="eins-modal-close"></div>   
+                                  <div className="eins-modal-preview"><img src={work.image}  alt="" />
+                                  </div>
+                                  <div className="eins-modal-text">
+                                      <p>{work.title}</p>
+                                      <p>Aqui es donde pondre la descripcion de la aplicacion. </p>
+                                      <div className="eins-modal-text-2">
+                                          <span>Link:</span> <a href="https://clinicaneuropanama.com/"target="_blank">{work.address}</a>
+                                      </div>
+                                      <div className="eins-modal-text-3">
+                                          <span>Technologies used:</span> 
+                                          <div className="eins-modal-tec">
+                                            {
+                                              work.tecnologias.map(item=>{
+                                                return(
+                                                  <div key={item.id}>
+                                                    <img src={item} alt="" />
+                                                    </div>
+                                                )
+                                              })
+                                            }
+                                              
+                                              {/* <img src="/img/css-icon.png" alt="" />                                             */}
+                                          </div>
+                                      </div>
+                                  </div>
+                              </div>
+                          </div>
+                        </div>
                     </div>
                 )
               })
@@ -219,8 +252,8 @@ const App=()=> {
         </div>
       </section>
       {/* Aqui va la inforamacion de contacto */}
-      <div className='contact'>
-        <div class="container-lg">
+      <section className='contact' id='contact'>
+        <div className="container-lg">
           <div className='contact__title-top'>
             <div className='works__toptitle'></div>
               <h1 className='container-lg '>My contacts</h1>
@@ -245,12 +278,12 @@ const App=()=> {
             </div>
             <div className='contact__form'>
               {/* El numero al final del http es mi correo codificado */}
-              <form class="form"action="https://formsubmit.co/c312390735e5237b4d69ef8648149f8c" method="POST">
+              <form className="form"action="https://formsubmit.co/c312390735e5237b4d69ef8648149f8c" method="POST">
                 <div className='contact__interior'>
-                  <div className='contact__form_int'><input type="text" name="name" required /></div>
+                  <div className='contact__form_int'><input type="text" name="name" placeholder='Maria' required /></div>
                   <div className='contact__form_int'><input type="email" name="email" placeholder='nombre@hotmail.com' required/></div>
                   <div className='contact__form_int'><textarea rows="8"  /></div>
-                  <div className='contact__form_int'><button type="submit" value="Enviar"/></div>
+                  <div className='contact__form_int'><input type="submit" value="Enviar"/></div>
                   <input type="hidden" name="_next" value="http://localhost:3000"/>
                   <input type="hidden" name="_captcha" value="false"/>
                 </div>
@@ -259,11 +292,9 @@ const App=()=> {
             
           </div>
         </div>
-      </div>
+      </section>
       </main>
-      {
-
-      }
+      
       
     </div>
   );

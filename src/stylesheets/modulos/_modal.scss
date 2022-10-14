@@ -1,6 +1,10 @@
 .eins-modal-content {
     max-width: 700px;
-    background-color: var(--dark1);
+    background: $blue;
+    // background-color: var(--dark1);
+}
+.complement{
+    border: 2px solid rgba(9,16,33,.3) !important;
 }
 .eins-modal-preview {
     max-width: 350px;

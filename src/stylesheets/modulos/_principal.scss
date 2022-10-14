@@ -17,7 +17,7 @@
             height: 1100px;
         }
         @include Medium{
-            height: 960px;
+            // height: 960px;
         }
         @include Large{
             height: 1000px;
@@ -44,6 +44,16 @@
     margin-left: 0;
     margin-right: 0;
     @include Small{
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+    @include Medium{
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+    @include Large{
 
         margin-left: auto;
         margin-right: auto;

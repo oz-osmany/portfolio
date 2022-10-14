@@ -1,6 +1,6 @@
 .header{
     background-color: $blue;  
-    height: 80px;
+    height: 60px;
     position: fixed;
     top: 0;
     right: 0;
@@ -23,7 +23,7 @@
     }
     img{
         height: 30px;
-        margin-top: 40px;
+        margin-top: 15px;
         width: 55px;
         @include Small{
             height: 30px;
