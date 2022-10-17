@@ -218,13 +218,13 @@ const App=()=> {
                                   </div>
                                   <div className="eins-modal-text">
                                       <p>{work.title}</p>
-                                      <p>Aqui es donde pondre la descripcion de la aplicacion. </p>
+                                      <p>{work.description} </p>
                                       <div className="eins-modal-text-2">
                                           <span>Link:</span> <a href="https://clinicaneuropanama.com/"target="_blank">{work.address}</a>
                                       </div>
                                       <div className="eins-modal-text-3">
                                           <span>Technologies used:</span> 
-                                          <div className="eins-modal-tec">
+                                          <div className="eins-modal-tec eins-modal-flex">
                                             {
                                               work.tecnologias.map(item=>{
                                                 return(
@@ -281,10 +281,10 @@ const App=()=> {
               <form className="form"action="https://formsubmit.co/c312390735e5237b4d69ef8648149f8c" method="POST">
                 <div className='contact__interior'>
                   <div className='contact__form_int'><input type="text" name="name" placeholder='Maria' required /></div>
-                  <div className='contact__form_int'><input type="email" name="email" placeholder='nombre@hotmail.com' required/></div>
+                  <div className='contact__form_int'><input type="email" name="email" placeholder='youremail@hotmail.com' required/></div>
                   <div className='contact__form_int'><textarea rows="8"  /></div>
-                  <div className='contact__form_int'><input type="submit" value="Enviar"/></div>
-                  <input type="hidden" name="_next" value="http://localhost:3000"/>
+                  <div className='contact__form_int'><input type="submit" value="Send"/></div>
+                  <input type="hidden" name="_next" value="https://oz-tools.com/portfolio/"/>
                   <input type="hidden" name="_captcha" value="false"/>
                 </div>
               </form>
