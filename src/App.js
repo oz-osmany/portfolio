@@ -4,10 +4,20 @@ import { works } from './data/works';
 import { skills } from './data/skills';
 import hamburg from './image/icon-hamburger.svg';
 import 'animate.css';
-import 'eins-modal/dist/css/eins-modal.min.css'
-import 'eins-modal';
+// import 'eins-modal/dist/css/eins-modal.min.css'
+// import 'eins-modal';
+import {useUiStore,useDataStore} from './hooks'
+import { ModalComponent } from './components/ModalComponent';
 
 const App=()=> {
+
+  const { openDateModal } = useUiStore();
+  const {datos, send}=useDataStore();
+  
+   
+  
+
+  
   const osmany=require("./image/header-background.jpg");
   const engineer=require("./image/osmany.jpeg");
   const entrepreneur=require("./image/emprendedor.webp");
@@ -31,7 +41,12 @@ const App=()=> {
     //Cambiar opacidad de Hero
     hero.classList.toggle('hero__change');
   }
-  
+  const pressModal=(select)=>{
+    datos(select)
+    openDateModal();
+   
+    
+  }
   return (
     <div className='wrapper'>
       {/* Header */}
@@ -88,11 +103,11 @@ const App=()=> {
                       <img src={engineer} className='image'/>
                     </div>
                       <div className='contenedor_info'>
-                          <p className='info'>Hi, I am Osmany, my fiends call me Oz.
-                          Since my graduation at the university "CUJAE" I worked for 10 years in the telecommunications company ETECSA
-                          in the mobile telephony sector. There I went through several positions until I became a specialist in
-                           Core Network. Giving solutions to some of the company's problems, I found my passion for programming and
-                           from that moment on I study every day to improve my my skills.
+                          <p className='info'>Hi, I am Osmany, my friends call me Oz.
+                          I´m Telecommunication engineer and worked for 10 years for mobile network in Cuban Telecom Company ETECSA . 
+                          After work of several positions I became a specialist in Core Network of Cubacel Mobile Network where i made solutions 
+                          to some of the company's issues, then I found my passion for develop apps as its solution´s and from that moment i keep
+                           getting better at apps development. 
                           </p>
                         </div>
                   </div>
@@ -109,9 +124,10 @@ const App=()=> {
                       </div>
                       <div className='contenedor_info'>
                         <p className='info info1'>My other great passion is dancing. Dancing I feel free and I can get rid of the stress of the day.
-                                Parallel to the university I received training to teach traditional Cuban dances. From that moment on I worked
-                                 as a teacher teaching foreigners visiting Cuba. After 10 years I created my own school under the name Salsa en Casa with more than 20 teachers.
-                                  We have been very successful and have taught many people from all over the world.
+                         At the same time of university studies I received training to teach traditional Cuban dances. 
+                          From that moment on I worked as a teacher teaching foreigners visiting Cuba in diferent dancing schools.
+                           After 10 years of this I created my own school and it called ¨Salsa en Casa¨ with more than 20 teachers. 
+                           We have been very successful and have taught many people from all over the world In Havana.
                         </p>
                       </div>
                   </div>
@@ -153,8 +169,8 @@ const App=()=> {
                           return(
         
                                 <div className="skills__images" key={skill.id}>
-                                  <img src={skill.image} className="card-img-top skills__img" alt="ejemplo" />
                                   <div className="card-body skills__body">
+                                  <img src={skill.image} className="card-img-top skills__img" alt="ejemplo" />
                                     <p className="card-text skills__text">{skill.name}</p>
                                     <div className='row'>
                                       
@@ -203,51 +219,19 @@ const App=()=> {
                 return(
                     <div className="card works__cards" key={work.id}>
                       {/* <a data-modal-id={work.id}> */}
-                      <a data-modal-id={work.id} >
+                      <a data-modal-id={work.id} onClick={()=>pressModal(work)}>
                         <img src={work.image} className="card-img-top works__img" alt="ejemplo" />
                         {/* <div className="card-body">
                           <p className="card-text">{work.title}</p>
                         </div> */}
-                      </a>
-
-                        <div id={work.id} className="eins-modal" data-options="openTransition: expandIn; openDuration: 200;">
-                          <div className="eins-modal-content complement">
-                              <div className="pw-content"> 
-                                  <div className="eins-modal-close"></div>   
-                                  <div className="eins-modal-preview"><img src={work.image}  alt="" />
-                                  </div>
-                                  <div className="eins-modal-text">
-                                      <p>{work.title}</p>
-                                      <p>{work.description} </p>
-                                      <div className="eins-modal-text-2">
-                                          <span>Link:</span> <a href="https://clinicaneuropanama.com/"target="_blank">{work.address}</a>
-                                      </div>
-                                      <div className="eins-modal-text-3">
-                                          <span>Technologies used:</span> 
-                                          <div className="eins-modal-tec eins-modal-flex">
-                                            {
-                                              work.tecnologias.map(item=>{
-                                                return(
-                                                  <div key={item.id}>
-                                                    <img src={item} alt="" />
-                                                    </div>
-                                                )
-                                              })
-                                            }
-                                              
-                                              {/* <img src="/img/css-icon.png" alt="" />                                             */}
-                                          </div>
-                                      </div>
-                                  </div>
-                              </div>
-                          </div>
-                        </div>
+                      </a>        
                     </div>
                 )
               })
             }
+               <ModalComponent  valor={send}/>
           </div>
-         
+          
 
         </div>
       </section>
@@ -270,7 +254,7 @@ const App=()=> {
                   <img src={git} className='contact__img contact__git'/>
                 </a>
                 </li>
-                <li><a href='https://drive.google.com/file/d/1hd_pY6HRQjwWF2WeZgYM6FPv39nRjx38/view?usp=sharing'>
+                <li><a href='https://drive.google.com/file/d/14JjYOGbDGdf8gN7aVyFChfqWcrhNdvsj/view?usp=sharing'>
                   <img src={cv} className='contact__img'/>
                   </a></li>
                 
