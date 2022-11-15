@@ -38,8 +38,8 @@ export const works=[
         "title":"Loopstudios.",
         "description":"Template developed with React as my training",
         "image": require('../image/loopstudios.jpg'),
-        "address":"https://oz-osmany.github.io/oz-loopstudio",
-        "tecnologias": [require('../image/html.png'),require('../image/html.png')]
+        "address":"https://loopstudio.oz-tools.com",
+        "tecnologias": [require('../image/html.png'),require('../image/css.png')]
     },
     {
         "id": 6,
@@ -54,7 +54,7 @@ export const works=[
         "title":"Shortly.",
         "description":"Template developed with React as my training",
         "image": require('../image/shortly.jpg'),
-        "address":"https://oz-osmany.github.io/shortly/",
+        "address":"https://shortly.oz-tools.com/",
         "tecnologias": [require('../image/html.png'),require('../image/css.png')]
     },
     {
@@ -62,7 +62,7 @@ export const works=[
         "title":"Huddle.",
         "description":"Template developed with React as my training",
         "image": require('../image/huddle.jpg'),
-        "address":"https://oz-osmany.github.io/huddle-landing/",
+        "address":"https://huddle.oz-tools.com",
         "tecnologias": [require('../image/html.png'),require('../image/css.png')]
     },
     {
