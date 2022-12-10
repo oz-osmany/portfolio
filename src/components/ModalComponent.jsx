@@ -54,7 +54,7 @@ export const ModalComponent =({valor})=> {
                             {/* <div className="modal__title"> */}
                                 <div className="modal__title">
                                   <p>{item.title}</p>
-                                  <p>{item.description} </p>
+                                  <p className='modal__description'>{item.description} </p>
                                 </div>
                                 <div className="">
                                   <span>Link:</span>

@@ -20,7 +20,7 @@ export const works=[
         "title":"Oz-crm",
         "description":"CRM developed for a tour operator. Here you can process information from contacts and the companies with which they have relationships.",
         "image": require('../image/crm.jpg'),
-        "address":"https://salsa.oz-tools.com",
+        "address":"https://www.ozcrm.oz-tools.com",
         "tecnologias": [require('../image/wordpress.png'),require('../image/sass.png'),require('../image/mongo.png'),require('../image/react.png')]
     },
     {
