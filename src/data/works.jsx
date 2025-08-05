@@ -4,7 +4,7 @@ export const works=[
         "title":"SalsaenCasa",
         "description":"Web developed for the Salsa en Casa school",
         "image": require('../image/salsaencasa.jpg'),
-        "address":"https://salsa.oz-tools.com",
+        "address":"https://salsaencasacuba.com",
         "tecnologias": [require('../image/wordpress.png'),require('../image/css.png')]
     },
     {
@@ -68,7 +68,7 @@ export const works=[
     {
         "id": 9,
         "title":"Fast solutions.",
-        "description":"Application developed to give several solutions to cumbersome processes and tasks in the cellular network in Cuba.",
+        "description":"Application developed to give several solutions to processes and tasks in the cellular network in Cuba.",
         "image": require('../image/automatizacion.jpg'),
         "address":"https://github.com/oz-osmany/soluciones_rapidaas",
         "tecnologias": [require('../image/java.png'),require('../image/mysql.png')]

@@ -1,66 +1,54 @@
 export const skills=[
     {
         "id": 1,
-        "rate":"5",
+        "rate":"4",
         "image": require('../image/html.png'),
         "name": "Html"
     },
     {
         "id": 2,
-        "rate":"5",
+        "rate":"4",
         "image": require('../image/css.png'),
         "name": "Css"
     },
     {
         "id": 3,
-        "rate":"5",
+        "rate":"4",
         "image": require('../image/javascript.png'),
         "name": "Javascript"
     },
     {
         "id": 4,
-        "rate":"3",
-        "image": require('../image/php.png'),
-        "name": "Php"
-    },
-    {
-        "id": 5,
-        "rate":"3",
-        "image": require('../image/java.gif'),
-        "name":"Java"
-    },
-    {
-        "id": 6,
         "rate":"4",
         "image": require('../image/mysql.png'),
         "name":"MySql"
     },
     {
-        "id": 7,
+        "id": 5,
         "rate":"3",
         "image": require('../image/mongo.png'),
         "name": "Mondo db"
     },
     {
-        "id": 8,
+        "id": 6,
         "rate":"4",
         "image": require('../image/react.png'),
         "name" : "React"
     },
     {
-        "id": 9,
+        "id": 7,
         "rate":"4",
         "image": require('../image/reactNative.png'),
         "name": "React-Nat"
     },
     {
-        "id": 10,
+        "id": 8,
         "rate":"4",
         "image": require('../image/git.png'),
         "name" :"Git"
     },
     {
-        "id": 11,
+        "id": 9,
         "rate":"4",
         "image": require('../image/node.png'),
         "name" : "Node js"

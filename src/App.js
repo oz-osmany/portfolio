@@ -73,7 +73,7 @@ const App=()=> {
             <div className="row hero__row">
                 <div className="col-lg-6">
                     <div className="hero__text-container">
-                        <h1 className="hero__h1-large" id='hero'>Software Developer UX <strong className='hero__strong'>apps</strong>  Backend <strong className='hero__strong'>&</strong> Frontend</h1>
+                        <h1 className="hero__h1-large" id='hero'>Frontend Developer <strong className='hero__strong'>apps</strong>  Backend <strong className='hero__strong'>&</strong> Frontend</h1>
                         <a className="btn-solid-lg page-scroll" href="#about">Discover</a>
                         <a className="btn-outline-lg page-scroll" href="#contact"><i className="fas fa-user"></i>Contact Me</a>
                     </div> 
